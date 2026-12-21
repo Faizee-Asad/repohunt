@@ -1,0 +1,5 @@
+[
+  {"name": "Excalidraw", "repo": "excalidraw/excalidraw", "description": "Virtual whiteboard for sketching hand-drawn style diagrams, runs in the browser.", "category": "Design", "language": "TypeScript", "tags": ["whiteboard", "diagrams"], "added": "2026-12-20"},
+  {"name": "Mermaid", "repo": "mermaid-js/mermaid", "description": "Generate diagrams and flowcharts from text definitions, inside Markdown.", "category": "Developer Tools", "language": "TypeScript", "tags": ["diagrams", "markdown"], "added": "2026-12-20"},
+  {"name": "Jekyll", "repo": "jekyll/jekyll", "description": "Static site generator that turns plain text into websites, built for GitHub Pages.", "category": "Developer Tools", "language": "Ruby", "tags": ["static-site", "blog"], "added": "2026-12-20"}
+]

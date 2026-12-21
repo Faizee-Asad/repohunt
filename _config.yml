@@ -1,0 +1,7 @@
+title: RepoHunt
+tagline: Open-source repos, submitted by the people who built them
+description: A free directory of open-source GitHub projects, submitted by their makers. No accounts to browse, no star swaps.
+url: https://repohunt.dev
+lang: en
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [scripts, PRD.md, CONTRIBUTING.md, Gemfile, README.md, LICENSE]

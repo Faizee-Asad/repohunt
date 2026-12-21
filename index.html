@@ -1,0 +1,20 @@
+---
+layout: default
+title: Open-source repos worth opening
+---
+{% assign repos = site.data.repos | sort: "added" | reverse %}
+{% assign cats = repos | map: "category" | uniq | sort %}
+<section class="hero">
+<h1>Repos worth opening.</h1>
+<p>Open-source projects submitted by the people who built them. Browse without an account. Submit with one pull request.</p>
+<input id="q" type="search" placeholder="Search {{ repos.size }} repos by name, topic or language" aria-label="Search repos" autocomplete="off">
+</section>
+<div class="wrap">
+<aside aria-label="Categories"><button class="cat on" data-cat="">All <b>{{ repos.size }}</b></button>
+{% for c in cats %}{% assign n = repos | where: "category", c | size %}<button class="cat" data-cat="{{ c }}">{{ c }} <b>{{ n }}</b></button>{% endfor %}</aside>
+<main id="list">
+{% for r in repos %}<a class="row" href="https://github.com/{{ r.repo }}" rel="noopener" data-cat="{{ r.category }}" data-s="{{ r.name | downcase }} {{ r.repo | downcase }} {{ r.description | downcase }} {{ r.language | downcase }} {{ r.tags | join: ' ' | downcase }}">
+<span class="slug">{{ r.repo }}</span><span class="desc"><strong>{{ r.name }}</strong> {{ r.description }}</span><span class="meta">{{ r.category }}{% if r.language %}, {{ r.language }}{% endif %}</span></a>
+{% endfor %}
+<p id="none" hidden>No repo matches. <a href="/submit/">Submit yours</a> and it will show up here.</p>
+</main></div>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title and page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+{% seo title=false %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem('rh-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">RepoHunt</a>
+<nav><a href="/submit/">Submit a repo</a><a href="https://github.com/repohunt/repohunt">GitHub</a><button id="theme" type="button" aria-label="Switch light or dark mode">Theme</button></nav></header>
+{{ content }}
+<footer class="foot"><p>RepoHunt lists repos submitted by their makers. It never trades stars and never asks you to sign in. <a href="/about/">About</a> <a href="/privacy/">Privacy</a></p></footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

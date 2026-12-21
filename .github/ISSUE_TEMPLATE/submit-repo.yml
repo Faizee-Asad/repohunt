@@ -1,0 +1,26 @@
+name: Submit a repo
+description: Ask a maintainer to add your repo
+title: "Add: owner/name"
+labels: [submission]
+body:
+  - type: input
+    id: repo
+    attributes: {label: Repo (owner/name), placeholder: owner/my-tool}
+    validations: {required: true}
+  - type: textarea
+    id: desc
+    attributes: {label: Plain description (20 to 160 characters)}
+    validations: {required: true}
+  - type: dropdown
+    id: cat
+    attributes:
+      label: Category
+      options: [Developer Tools, CLI, Web Apps, AI and ML, Libraries, Mobile, Games, Education, Self-hosted, Productivity, Design, Data]
+    validations: {required: true}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Confirm
+      options:
+        - {label: "I made or maintain this project and it is public", required: true}
+        - {label: "I am not asking for star, follow or like exchanges", required: true}
